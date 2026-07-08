@@ -1,0 +1,93 @@
+services:
+  preparador:
+    build: .
+    volumes:
+      - .:/app
+    command: python split_logs.py
+
+  mapper1:
+    build: .
+    volumes:
+      - .:/app
+    command: python mapper.py splits/part_00.txt
+    depends_on:
+      - preparador
+
+  mapper2:
+    build: .
+    volumes:
+      - .:/app
+    command: python mapper.py splits/part_01.txt
+    depends_on:
+      - preparador
+
+  mapper3:
+    build: .
+    volumes:
+      - .:/app
+    command: python mapper.py splits/part_02.txt
+    depends_on:
+      - preparador
+
+  mapper4:
+    build: .
+    volumes:
+      - .:/app
+    command: python mapper.py splits/part_03.txt
+    depends_on:
+      - preparador
+
+  reducer1:
+    build: .
+    volumes:
+      - .:/app
+    command: python reducer.py 0
+    depends_on:
+      - mapper1
+      - mapper2
+      - mapper3
+      - mapper4
+
+  reducer2:
+    build: .
+    volumes:
+      - .:/app
+    command: python reducer.py 1
+    depends_on:
+      - mapper1
+      - mapper2
+      - mapper3
+      - mapper4
+
+  reducer3:
+    build: .
+    volumes:
+      - .:/app
+    command: python reducer.py 2
+    depends_on:
+      - mapper1
+      - mapper2
+      - mapper3
+      - mapper4
+
+  reducer4:
+    build: .
+    volumes:
+      - .:/app
+    command: python reducer.py 3
+    depends_on:
+      - mapper1
+      - mapper2
+      - mapper3
+      - mapper4
+
+  combiner:
+    build: .
+    volumes:
+      - .:/app
+    command: python combiner.py
+    depends_on:
+      - reducer1
+      - reducer2
+      - reducer3
+      - reducer4

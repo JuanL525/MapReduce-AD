@@ -1,0 +1,5 @@
+ana no se presentó a la hora debida un total de 9 veces en las fechas: 2025-07-20 (2 veces), 2025-07-21 (1 vez), 2025-07-23 (2 veces), 2025-07-24 (2 veces) y 2025-07-26 (2 veces).
+carla no se presentó a la hora debida un total de 8 veces en las fechas: 2025-07-22 (2 veces), 2025-07-24 (2 veces), 2025-07-25 (2 veces) y 2025-07-26 (2 veces).
+daniel no se presentó a la hora debida un total de 8 veces en las fechas: 2025-07-20 (1 vez), 2025-07-23 (2 veces), 2025-07-24 (2 veces), 2025-07-25 (1 vez) y 2025-07-26 (2 veces).
+luis no se presentó a la hora debida un total de 7 veces en las fechas: 2025-07-21 (1 vez), 2025-07-22 (2 veces), 2025-07-23 (1 vez), 2025-07-25 (2 veces) y 2025-07-26 (1 vez).
+pedro no se presentó a la hora debida un total de 9 veces en las fechas: 2025-07-21 (2 veces), 2025-07-22 (1 vez), 2025-07-23 (2 veces), 2025-07-25 (2 veces) y 2025-07-26 (2 veces).
